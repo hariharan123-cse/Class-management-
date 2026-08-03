@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Student Management Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="wrap" aria-labelledby="app-title">
+    <h1 id="app-title">Student Management Dashboard</h1>
+
+    <form id="student-form" novalidate>
+      <div class="row">
+        <label for="name">Name</label>
+        <input id="name" name="name" required autocomplete="name">
+
+        <label for="reg">Reg No</label>
+        <input id="reg" name="reg" required>
+      </div>
+
+      <div class="row">
+        <label for="dob">DOB</label>
+        <input id="dob" name="dob" type="date">
+
+        <label for="department">Department</label>
+        <input id="department" name="department">
+      </div>
+
+      <div class="row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email">
+
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel">
+      </div>
+
+      <div class="row">
+        <label for="fee">Fee Amount (₹)</label>
+        <input id="fee" name="fee" type="number" min="0" value="0">
+
+        <label for="status">Status</label>
+        <select id="status" name="status">
+          <option>Paid</option>
+          <option>Pending</option>
+        </select>
+      </div>
+
+      <div class="row actions">
+        <button type="submit" id="add-btn">Add Student</button>
+        <button type="button" id="export-csv">Export CSV</button>
+        <input id="import-file" type="file" accept="text/csv" aria-label="Import CSV file">
+      </div>
+    </form>
+
+    <div class="search-row">
+      <label for="query">Search</label>
+      <input id="query" placeholder="Search by name or reg no" aria-label="Search students">
+    </div>
+
+    <section id="stats" aria-live="polite"></section>
+    <section id="list" aria-live="polite"></section>
+  </main>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
