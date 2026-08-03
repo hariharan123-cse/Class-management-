@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.env
+.idea/
+.vscode/
+coverage/
+
+# build artifacts
+dist/
+build/
+
+# OS files
+Thumbs.db
+
